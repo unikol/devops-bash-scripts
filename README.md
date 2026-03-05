@@ -1,4 +1,5 @@
 # devops-bash-scripts
+
 Collection of Bash scripts for Linux automation tasks.
 
 DevOps Bash Scripts
@@ -12,12 +13,3 @@ Examples:
 - folder automation
 - backup script
 - system info script
-
-# system-info.sh
-#!/bin/bash
-
-#echo "System information"
-#echo "Hostname: $(hostname)"
-#echo "Kernel: $(uname -r)"
-#echo "Uptime:"
-#uptime
